@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #17233a; background: #f3f5fa; font: 1.125rem/1.5 system-ui, sans-serif; }
+main { max-width: 46rem; margin: auto; padding: 1rem; }
+h1 { font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.14; }
+h2 { font-size: 1.12rem; margin: 0 0 .75rem; }
+ol { margin: 0; padding-left: 1.6rem; }
+li { margin: 0 0 .9rem; }
+ol > li { background: white; border-radius: .75rem; padding: 1rem; }
+ol > li::marker { font-weight: bold; }
+a { color: #124a9c; }
+nav { margin-bottom: 1rem; }
+nav a { display: block; padding: .5rem 0; }
+.screens { display: flex; flex-wrap: wrap; gap: .75rem; align-items: flex-start; }
+.screen { margin: 0; width: min(100%, 20rem); background: white; border: 5px solid #273344;
+  border-radius: 1.35rem; padding: .45rem .6rem .65rem; }
+.screen::before, .screen::after { content: ""; display: block; margin: .15rem auto;
+  background: #273344; border-radius: 1rem; width: 2rem; height: .2rem; }
+.screen::after { margin-top: .75rem; width: 3rem; }
+.desktop { border-radius: .45rem; }
+.desktop::before, .desktop::after { display: none; }
+figcaption { font-size: .9rem; font-weight: bold; padding: .4rem; border-bottom: 1px solid #dde4ec; }
+.row { padding: .55rem .35rem; font-size: .96rem; }
+.target { display: flex; align-items: center; justify-content: space-between; gap: .25rem;
+  border: 2px solid #ba2424; border-radius: .4rem; }
+.arrow { color: #ba2424; font-weight: 900; font-size: 1.8rem; line-height: 1; }
+.app-icon { display: flex; align-items: center; gap: .7rem; }
+img { max-width: 100%; height: auto; }
+summary { cursor: pointer; }
+.note { font-size: .95rem; }
